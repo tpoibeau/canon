@@ -9,12 +9,9 @@ Adresse prévue : https://tpoibeau.github.io/canon (dépôt `tpoibeau/canon`).
 - Styles : `assets/style.css`.
 - Chaque `git push` sur `main` republie le site en une ou deux minutes.
 
-## Logos obligatoires (ERC et UE)
-Les fichiers `assets/logos/erc-logo.png` et `assets/logos/eu-funded.png` sont des **substituts**.
-Remplacez-les par les fichiers officiels, sous les mêmes noms :
-- logo ERC : site de l'ERC, rubrique « Communicate your project » / logos ;
-- emblème UE « Funded by the European Union » : kit de communication de la Commission européenne.
-La mention de financement (avec le numéro 101265457) figure déjà en pied de page.
+## Logo obligatoire (ERC et UE)
+Le pied de page affiche le logo officiel combiné « Funded by the European Union / ERC » (`assets/logos/erc-eu-logo.png`)
+et la mention de financement avec le numéro 101265457. Ne pas le séparer ni le déformer.
 
 ## Espace membres (mot de passe)
 - Source en clair : `private-src/index.html`. **Ce dossier est ignoré par git : ne jamais le publier.**

@@ -81,7 +81,7 @@ blockquote.q { margin: 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--
 footer.site { border-top: 1px solid var(--rule); background: #fff; padding: 24px 0 32px; font-family: var(--sans); font-size: .82rem; color: var(--muted); }
 .funding { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
 .funding .logos { display: flex; gap: 18px; align-items: center; }
-.funding img { height: 64px; width: auto; }
+.funding img { height: 88px; width: auto; }
 .funding p { margin: 0; max-width: 62ch; }
 footer .links { margin-top: 14px; }
 
