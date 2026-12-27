@@ -4,7 +4,6 @@ title: "Computational Analysis of Narratives and the Organization of Novels"
 author_profile: true
 redirect_from:
   - /about/
-  - /index.html
 ---
 
 **CANON** is an ERC Advanced Grant project that develops natural language processing methods grounded in narratology to study very large collections of novels, combining the scale of distant reading with the precision of close reading. The project starts with French fiction and then turns to Russian literature, tracing how French novels, and in particular women writers, shaped the modern Russian novel.
