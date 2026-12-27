@@ -1,0 +1,10 @@
+# Site du projet ERC CANON
+# Dépôt prévu : github.com/tpoibeau/canon  ->  publié à https://tpoibeau.github.io/canon
+# Si le site est publié ailleurs (organisation, nom de domaine), changer url et baseurl.
+title: "CANON — Computational Analysis of Narratives and the Organization of Novels"
+description: "ERC Advanced Grant project (CNRS, Lattice): narratology at scale with natural language processing, on French and Russian novels."
+url: "https://tpoibeau.github.io"
+baseurl: "/canon"
+lang: en
+markdown: kramdown
+exclude: [README.md, package.json, package-lock.json, node_modules, private-src, encrypt.sh, preview.py, _preview]

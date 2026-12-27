@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · CANON</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="{{ site.baseurl }}/"><b>CANON</b><span>ERC Advanced Grant · CNRS / Lattice</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="{{ site.baseurl }}/" data-nav="home">Home</a>
+      <a href="{{ site.baseurl }}/project.html" data-nav="project">The project</a>
+      <a href="{{ site.baseurl }}/team.html" data-nav="team">Team</a>
+      <a href="{{ site.baseurl }}/news.html" data-nav="news">News &amp; positions</a>
+      <a class="private" href="{{ site.baseurl }}/internal/" title="Password-protected area for project members">Members&nbsp;🔒</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+{{ content }}
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="funding">
+      <div class="logos">
+        <img src="{{ site.baseurl }}/assets/logos/erc-logo.png" alt="European Research Council (ERC) logo">
+        <img src="{{ site.baseurl }}/assets/logos/eu-funded.png" alt="Funded by the European Union">
+      </div>
+      <p>Funded by the European Union (ERC, CANON, grant agreement no.&nbsp;101265457). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Council Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.</p>
+    </div>
+    <p class="links">Hosted by <a href="https://www.lattice.cnrs.fr/">Lattice</a> (CNRS, ENS-PSL, Université Sorbonne Nouvelle) · Principal investigator: <a href="https://tpoibeau.github.io/">Thierry Poibeau</a></p>
+  </div>
+</footer>
+<script>
+  // Marque la page courante dans le menu
+  (function () {
+    var key = "{{ page.nav }}";
+    var a = document.querySelector('nav.main a[data-nav="' + key + '"]');
+    if (a) a.setAttribute("aria-current", "page");
+  })();
+</script>
+</body>
+</html>
