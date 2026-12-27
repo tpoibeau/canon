@@ -1,26 +1,22 @@
 # Site du projet ERC CANON
 
-Site statique (Jekyll, sans thème externe) publié par GitHub Pages.
-Adresse prévue : https://tpoibeau.github.io/canon (dépôt `tpoibeau/canon`).
+Publié à https://tpoibeau.github.io/canon/ par GitHub Pages (branche `main`, dossier racine).
+Le site utilise le même modèle **AcademicPages** que https://tpoibeau.github.io, pour une présentation homogène.
 
 ## Modifier le site
-- Pages : `index.html`, `project.html`, `team.html`, `news.md` (Markdown : le plus simple pour les actualités et les offres de postes).
-- Menu, pied de page et mention de financement : `_layouts/default.html`.
-- Styles : `assets/style.css`.
+- Pages (Markdown) : `_pages/about.md` (accueil), `_pages/project.md`, `_pages/team.md`, `_pages/news.md`.
+- Menu : `_data/navigation.yml`.
+- Barre latérale (logo, nom, sous-titre) : bloc `author:` de `_config.yml`.
+- Pied de page avec la mention de financement ERC : `_includes/footer.html`.
+- Petits styles propres à CANON : fin de `assets/css/main.scss`.
 - Chaque `git push` sur `main` republie le site en une ou deux minutes.
 
 ## Logo obligatoire (ERC et UE)
-Le pied de page affiche le logo officiel combiné « Funded by the European Union / ERC » (`assets/logos/erc-eu-logo.png`)
-et la mention de financement avec le numéro 101265457. Ne pas le séparer ni le déformer.
+Le logo officiel combiné « Funded by the European Union / ERC » (`images/erc-eu-logo.png`) apparaît dans la barre latérale
+et en pied de page, avec la mention de financement (convention n° 101265457). Ne pas le séparer ni le déformer.
 
 ## Espace membres (mot de passe)
-- Source en clair : `private-src/index.html`. **Ce dossier est ignoré par git : ne jamais le publier.**
-  Conservez-le hors du dépôt public (dossier partagé de l'équipe).
-- Après modification : `CANON_PASSWORD='…' ./encrypt.sh` (nécessite Node.js), puis committer `internal/index.html`.
-- Protection : chiffrement AES dans le navigateur (StatiCrypt). Un seul mot de passe partagé, sans gestion
-  individuelle des accès. Ne pas y mettre de données personnelles ni de documents confidentiels :
-  y placer des liens vers le drive du projet.
-- Changer de mot de passe = relancer `encrypt.sh` avec le nouveau, puis le communiquer à l'équipe.
-
-## Aperçu local sans Jekyll
-`python3 preview.py` écrit un aperçu approximatif dans `_preview/` (ou `bundle exec jekyll serve` si Jekyll est installé).
+- Version chiffrée publiée : `internal/index.html` (avec `assets/style.css` et `assets/logos/`).
+- Source en clair : `private-src/index.html`, **à ne jamais publier** (dossier ignoré par git ; à garder dans le drive de l'équipe).
+- Après modification : copier la source dans `private-src/`, puis `CANON_PASSWORD='…' ./encrypt.sh` (Node.js), et committer `internal/index.html`.
+- Protection légère (StatiCrypt) : un seul mot de passe partagé ; pas de données personnelles ni de documents confidentiels.

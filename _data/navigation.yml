@@ -1,0 +1,16 @@
+# Menu du site CANON (même modèle AcademicPages que tpoibeau.github.io)
+main:
+  - title: "The project"
+    url: /project/
+
+  - title: "Team"
+    url: /team/
+
+  - title: "News & positions"
+    url: /news/
+
+  - title: "Members 🔒"
+    url: /internal/
+
+  - title: "PI's website"
+    url: https://tpoibeau.github.io/
