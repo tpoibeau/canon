@@ -14,7 +14,7 @@ CANON brings together specialists of natural language processing, narratology, l
 - [Antoine Bourgois](https://sites.google.com/view/antoinebourgois/%C3%A0-propos), PhD student: computational narratology, characterizing characters in French fiction
 - [Denise Atzori](https://www.lattice.cnrs.fr/membres/denise-atzori/), PhD student: automatic analysis of children's literature in three languages (French, English, Italian)
 - [Maria Kirbasova](https://www.lattice.cnrs.fr/membres/maria-kirbasova/), PhD student: transfers between French and Russian literature in the 19th century
-- Kirill Milintsevich
+- Kirill Milintsevich, postdoctoral researcher: automatic analysis of literary texts (coreference, character speech in novels)
 
 **Collaborators at Lattice**
 - David Kletz, associate professor (maître de conférences), Université Sorbonne Nouvelle and Lattice
