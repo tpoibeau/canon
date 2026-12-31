@@ -17,7 +17,7 @@ The method is user-centred: literary scholars formulate the research questions, 
 
 - **French:** the [Chapitres corpus](https://doi.org/10.5281/zenodo.7446728) (1,928 novels, 1811–1994) and about 15,000 novels from Gallica, the digital library of the Bibliothèque nationale de France (1600–1950).
 - **Russian:** a corpus of about 3,000 novels, built from openly available digital libraries.
-- **English:** through collaborations with the Stanford Literary Lab and David Bamman’s group at UC Berkeley, creators of BookNLP.
+- **English and other European languages:** English-language corpora, and corpora in other European languages for the comparative studies.
 
 ## Work packages
 
@@ -34,6 +34,7 @@ The method is user-centred: literary scholars formulate the research questions, 
 <span class="canon-wp wp3">WP3</span> **French–Russian exchanges and women writers**
 - Russian corpora and NLP tools, built with multilingual models
 - Comparative studies: character demography, sentimental and moral themes from Genlis, Cottin or Sand
+- Extension to other European literatures and to their mutual influences
 - Guidelines for universal literary annotation
 
 <span class="canon-wp wp4">WP4</span> **Re-assessing LLMs for literary studies**

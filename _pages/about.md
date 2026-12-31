@@ -6,13 +6,13 @@ redirect_from:
   - /about/
 ---
 
-**CANON** is an ERC Advanced Grant project that develops natural language processing methods grounded in narratology to study very large collections of novels, combining the scale of distant reading with the precision of close reading. The project starts with French fiction and then turns to Russian literature, tracing how French novels, and in particular women writers, shaped the modern Russian novel.
+**CANON** is an ERC Advanced Grant project that develops natural language processing methods grounded in narratology to study very large collections of novels, combining the scale of distant reading with the precision of close reading. The project starts with French fiction and then turns to Russian and other European literatures, to study how literary traditions in Europe influenced one another. Russia is the main case study, tracing how French novels, and in particular women writers, shaped the modern Russian novel, but the aim is to generalise beyond it.
 
 <div class="canon-facts">
   <div><strong>Funding</strong>ERC Advanced Grant no. 101265457</div>
   <div><strong>Duration</strong>60 months (start date to be announced)</div>
   <div><strong>Host</strong>CNRS, Lattice (CNRS, ENS-PSL, Sorbonne Nouvelle)</div>
-  <div><strong>Languages</strong>French, Russian, with English through partners</div>
+  <div><strong>Languages</strong>French, Russian and other European languages, including English</div>
 </div>
 
 ## The questions
@@ -25,7 +25,7 @@ Human analysis does not scale, and automated approaches have so far remained sup
 
 - **Narratology at scale:** model characters, plot, narrative voice and time across French novels from the 17th to the 20th century, using corpora of about 2,000 and 15,000 novels.
 - **Tools built for fiction:** extend [PROPP](https://github.com/lattice-8094/propp), our open-source pipeline for characters and coreference in long narratives, to new narratological tasks, with annotated reference corpora.
-- **French–Russian exchanges:** compare the two traditions and test how French sentimental novels, many written by women, were read and reworked by Russian authors.
+- **Literary exchanges in Europe:** study how European literary traditions influenced one another, starting with France and Russia: how French sentimental novels, many written by women, were read and reworked by Russian authors. The approach will then be extended to other European languages.
 - **LLMs under scrutiny:** evaluate what large language models really understand of literary texts, from memorisation of famous books to comparisons with human readers in eye-tracking studies.
 
 [Read more about the project →](/canon/project/)

@@ -7,6 +7,10 @@ author_profile: true
 
 **News**
 <!-- Ajouter les nouvelles en haut de la liste, la plus récente d'abord. -->
+- **December 2026** — Three papers accepted at the [Computational Humanities Research conference](https://2027.computational-humanities-research.org/programme_full/) (CHR 2027, Manchester, 5–8 January 2027):
+  - Jean Barré, Antoine Bourgois, Thierry Poibeau, [Serialization and the Character-System: Measuring Narrative Concentration in French Fiction (1800–1940)](https://anthology.ach.org/volumes/vol0007/serialization-and-the-character-system-measuring-narrative/)
+  - Denise Atzori, Thierry Poibeau, [Text Says Girls, Images Say Boys: The Representation Gap in French Children's Literature (1833–1943)](https://anthology.ach.org/volumes/vol0007/text-says-girls-images-say-boys-the-representation-gap-in/)
+  - Thierry Poibeau, [What Do Historical Language Models Model?](https://anthology.ach.org/volumes/vol0007/what-do-historical-language-models-model/)
 - **2026** — CANON is awarded an ERC Advanced Grant (grant agreement no. 101265457), hosted by the CNRS at the Lattice laboratory.
 
 **Open positions**
