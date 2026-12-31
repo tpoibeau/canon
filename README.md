@@ -12,8 +12,7 @@ Le site utilise le même modèle **AcademicPages** que https://tpoibeau.github.i
 - Chaque `git push` sur `main` republie le site en une ou deux minutes.
 
 ## Logo obligatoire (ERC et UE)
-Le logo officiel combiné « Funded by the European Union / ERC » (`images/erc-eu-logo.png`) apparaît dans la barre latérale
-et en pied de page, avec la mention de financement (convention n° 101265457). Ne pas le séparer ni le déformer.
+Le logo du projet (`images/canon-wordmark.png`) apparaît en tête de la barre latérale. Le logo officiel combiné « Funded by the European Union / ERC » (`images/erc-eu-logo.png`) apparaît en pied de page de toutes les pages, avec la mention de financement (convention n° 101265457). Ne pas le séparer ni le déformer.
 
 ## Espace membres (mot de passe)
 - Version chiffrée publiée : `internal/index.html` (avec `assets/style.css` et `assets/logos/`).
