@@ -62,6 +62,9 @@ h3 { font-size: 1.4em; }
 .author__avatar img { max-width: 200px; }
 @media (max-width: 1023px) { .author__avatar { width: 120px; } .author__avatar img { width: 120px; } }
 /* le nom « CANON » figure déjà dans le logo : on le garde pour les lecteurs d'écran seulement */
+html[data-theme="dark"] .author__avatar img { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
+.canon-funding p { color: #4a4a4a; }
+html[data-theme="dark"] .canon-funding p { color: #d0d0d0; }
 .author__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .canon-funding { display: flex; gap: 1.2em; align-items: center; flex-wrap: wrap; margin: 0 0 1em; }
 .canon-funding img { height: 80px; width: auto; }
