@@ -10,8 +10,15 @@ CANON brings together specialists of natural language processing, narratology, l
 **Principal investigator**
 - [Thierry Poibeau](https://tpoibeau.github.io/), CNRS research director at Lattice (CNRS, ENS-PSL, Université Sorbonne Nouvelle), PRAIRIE-PSAI chair, affiliated lecturer at the University of Cambridge
 
-**Project members**
-- The project will recruit postdoctoral researchers, PhD students and engineers. Their names will appear here as they join (see [News & positions](/canon/news/)).
+**Project members** (funded by CANON)
+- [Antoine Bourgois](https://sites.google.com/view/antoinebourgois/%C3%A0-propos), PhD student: computational narratology, characterizing characters in French fiction
+- [Denise Atzori](https://www.lattice.cnrs.fr/membres/denise-atzori/), PhD student: automatic analysis of children's literature in three languages (French, English, Italian)
+- [Maria Kirbasova](https://www.lattice.cnrs.fr/membres/maria-kirbasova/), PhD student: transfers between French and Russian literature in the 19th century
+- Kirill Milintsevich
+
+**Collaborators at Lattice**
+- David Kletz, associate professor (maître de conférences), Université Sorbonne Nouvelle and Lattice
+- Virginie Pauchont, Lattice: project management
 
 **Scholars involved: French literature and literary theory**
 - Raphaël Baroni (Université de Lausanne)

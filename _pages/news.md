@@ -11,16 +11,4 @@ author_profile: true
 
 **Open positions**
 
-Several positions will open over the course of the project. Calls will be published on this page and on the usual mailing lists.
-
-| Position | Focus | Indicative period |
-| --- | --- | --- |
-| Postdoctoral researcher | Studies of French literary corpora, literature and computational humanities | Months 1–36 |
-| Postdoctoral researcher | Adapting the language processing modules to Russian, multilingual NLP | Months 12–48 |
-| Postdoctoral researcher | Eye-tracking experiments on readers and language models | Months 12–30 |
-| PhD student | French literature and digital humanities | Months 1–36 |
-| PhD student | NLP models for French integrating narratological concepts | Months 1–36 |
-| PhD student | Russian language and literature, French–Russian comparative studies | Months 12–48 |
-| Research engineer | Language processing pipeline for French, then Russian | Months 1–48 |
-
-Interested in joining? Write to the principal investigator: thierry.poibeau [at] ens.psl.eu.
+Internships and positions funded by CANON are advertised on the usual mailing lists and on the [CNRS job portal](https://emploi.cnrs.fr/) (Portail emploi CNRS). Please apply through these calls only: unsolicited applications are not considered.
